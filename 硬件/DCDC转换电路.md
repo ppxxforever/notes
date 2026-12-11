@@ -55,4 +55,11 @@ DCDC转换器是输入、输出电压类型均为直流的一种开关电源；�
 ![image.png](https://notes-1361987228.cos.ap-beijing.myqcloud.com/20261211140636017.png)
 
 同步buck
+![image.png](https://notes-1361987228.cos.ap-beijing.myqcloud.com/20261211142154208.png)
+
+方针的时候注意不要用理想mos管
+仿真的时候参数计算：
+根据输出电压得出控制pwm的占空比，即$D=V_{out}/V_{in}$
+根据纹波的大小得出电感L1的大小:
+
 
